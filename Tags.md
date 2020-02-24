@@ -1,14 +1,14 @@
 Tags for spawning:
 
-# Spawning Criteria
+### Spawning Criteria
 * **races**
-# Structure Ownership
+### Structure Ownership
 
-# Factions
+### Factions
 
-# Special block handling
+### Special block handling
 
-# Conditional block handling
+### Conditional block handling
 
 
 * races
