@@ -23,6 +23,10 @@ It also handles what capacity remains on the ZPM.
 
 This will allow the stargate to generate, merge and link to any nearby DHD properly.
 
+* The **dhd** tag should be placed directly above any DHD block.
+
+This will do conditional handling around how often the block should spawn, as well as link it to any stargate the spawned nearby. It will also placed a random amount of naquadah in the inventory on occasion.
+
 * races
 * chance
 * npcSpawns
