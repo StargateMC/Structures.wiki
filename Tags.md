@@ -7,6 +7,10 @@ Tags for spawning:
 This will restrict the structure to only spawn on worlds with a native faction that is of the above development level.
 If this tag is missing, it will spawn regardless of a worlds' development level.
 
+* The **races** tag specifies what races this structure can spawn for. This means that if a structure is spawned on a world with a native faction, it will only be maintained/undamaged/populated by npcs if it matches the above world's race.
+
+If this tag is not set, the structure will spawn for all races.
+
 ### Structure Ownership
 
 ### Factions
@@ -32,12 +36,10 @@ This will allow the stargate to generate, merge and link to any nearby DHD prope
 
 This will do conditional handling around how often the block should spawn, as well as link it to any stargate the spawned nearby. It will also placed a random amount of naquadah in the inventory on occasion.
 
-* races
 * chance
 * npcSpawns
 * biomes
 * createsFaction
-* sgbase
 * requiresHabitableZone
 * requiresNearStar
 * requiresFarFromStar
@@ -58,4 +60,3 @@ This will do conditional handling around how often the block should spawn, as we
 * requiresNoRings
 * requiresNoAtmosphere
 * requiresNoFaction
-* zpm
