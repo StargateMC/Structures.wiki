@@ -11,7 +11,9 @@ If this tag is missing, it will spawn regardless of a worlds' development level.
 
 If this tag is not set, the structure will spawn for all races.
 
-### Structure Ownership
+### Npcs
+
+* The **npcSpawns** tag on a block will cause It to be replaced by an npc.
 
 
 ### Factions
