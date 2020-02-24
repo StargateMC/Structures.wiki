@@ -1,5 +1,16 @@
 Tags for spawning:
 
+# Spawning Criteria
+* **races**
+# Structure Ownership
+
+# Factions
+
+# Special block handling
+
+# Conditional block handling
+
+
 * races
 * chance
 * npcSpawns
