@@ -1,7 +1,11 @@
 Tags for spawning:
 
 ### Spawning Criteria
-* **races**
+
+* The **developmentStage** tag specifies how advanced this structure is. 0 constitutes primitive, 7 constitutes the structure being of ancient level tech/design.
+
+This will restrict the structure to only spawn on worlds with a native faction that is of the above development level.
+
 ### Structure Ownership
 
 ### Factions
@@ -31,7 +35,6 @@ This will do conditional handling around how often the block should spawn, as we
 * chance
 * npcSpawns
 * biomes
-* developmentStage
 * createsFaction
 * sgbase
 * requiresHabitableZone
