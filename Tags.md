@@ -13,11 +13,10 @@ If this tag is not set, the structure will spawn for all races.
 
 ### Structure Ownership
 
+
 ### Factions
 
 ### Special block handling
-
-### Conditional block handling
 
 Some blocks require special handling to be placed correctly during generation.
 
