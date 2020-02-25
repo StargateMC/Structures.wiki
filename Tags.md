@@ -2,18 +2,18 @@
 
 # Spawning Criteria
 
-* biomes: A comma seperated list of biome wildcards. Usage: ('biomes:forest,desert,mountains') will allow this structure to spawn in biomes that contain one or more of those 3 words. If excluded, the structure can spawn in all biomes.
-* races: A comma seperated list of races. Usage: ('races:WRAITH,HUMANS,JAFFA') will allow this structure to spawn on npcs for, and on world controlled by a faction of this race. If excluded, the structure can spawn in all races.
-* requiresFaction : This tag being on a data block anywhere within the structure will generate only if a faction is present on the world (Usage: 'requiresFaction')
-* requiresNoFaction : This tag being on a data block anywhere within the structure will generate only if no faction is present on the world (Usage: 'requiresNoFaction')
-* requiresHabitableZone : This tag being present means the structure will only spawn on a planet that is in a similar position to that of earth, compared to its star. (Usage: 'requiresHabitableZone')
-* requiresNearStar : This tag being present means the structure will only spawn on a planet that is in a similar position to that of venus, compared to its star. (Usage: 'requiresNearStar')
-* requiresFarFromStar : This tag being present means the structure will only spawn on a planet that is in a similar position to that of saturn, compared to its star. (Usage: 'requiresFarFromStar')
-* requiresAtmosphere : This tag being present means the structure will only spawn on a planet with an atmosphere. (Usage: 'requiresAtmosphere')
-* requiresNoAtmosphere : This tag being present means the structure will only spawn on a planet with no atmosphere. (Usage: 'requiresNoAtmosphere')
-* requiresPlanet : This tag being present means the structure will only spawn on a planet, not a moon. (Usage: 'requiresPlanet')
-* requiresMoon : This tag being present means the structure will only spawn on a moon, not a planet. (Usage: 'requiresMoon')
-* requiresRings : This tag being present means the structure will only spawn on a moon or planet with rings. (Usage: 'requiresRings')
+* **biomes**: A comma seperated list of biome wildcards. Usage: ('biomes:forest,desert,mountains') will allow this structure to spawn in biomes that contain one or more of those 3 words. If excluded, the structure can spawn in all biomes.
+* **races**: A comma seperated list of races. Usage: ('races:WRAITH,HUMANS,JAFFA') will allow this structure to spawn on npcs for, and on world controlled by a faction of this race. If excluded, the structure can spawn in all races.
+* **requiresFaction **: This tag being on a data block anywhere within the structure will generate only if a faction is present on the world (Usage: 'requiresFaction')
+* **requiresNoFaction **: This tag being on a data block anywhere within the structure will generate only if no faction is present on the world (Usage: 'requiresNoFaction')
+* **requiresHabitableZone **: This tag being present means the structure will only spawn on a planet that is in a similar position to that of earth, compared to its star. (Usage: 'requiresHabitableZone')
+* **requiresNearStar **: This tag being present means the structure will only spawn on a planet that is in a similar position to that of venus, compared to its star. (Usage: 'requiresNearStar')
+* **requiresFarFromStar **: This tag being present means the structure will only spawn on a planet that is in a similar position to that of saturn, compared to its star. (Usage: 'requiresFarFromStar')
+* **requiresAtmosphere **: This tag being present means the structure will only spawn on a planet with an atmosphere. (Usage: 'requiresAtmosphere')
+* **requiresNoAtmosphere **: This tag being present means the structure will only spawn on a planet with no atmosphere. (Usage: 'requiresNoAtmosphere')
+* **requiresPlanet **: This tag being present means the structure will only spawn on a planet, not a moon. (Usage: 'requiresPlanet')
+* **requiresMoon **: This tag being present means the structure will only spawn on a moon, not a planet. (Usage: 'requiresMoon')
+* **requiresRings **: This tag being present means the structure will only spawn on a moon or planet with rings. (Usage: 'requiresRings')
 * requiresNoRings : This tag being present means the structure will only spawn on a moon or planet with no rings. (Usage: 'requiresNoRings')
 * developmentStage: This tag being present means that the structure is of a certain technology level. 0 meaning no civilisation, 1 is tribal/medieval, 2 would be pre-industrial, 3 would be Tauri, 4 Would be goauld level, 5 Tollanan, 6 Asgard, 7 Ancients.
 
