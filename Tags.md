@@ -15,7 +15,7 @@
 * **requiresMoon**: This tag being present means the structure will only spawn on a moon, not a planet. **(Usage: 'requiresMoon')**
 * **requiresRings**: This tag being present means the structure will only spawn on a moon or planet with rings. **(Usage: 'requiresRings')**
 * **requiresNoRings**: This tag being present means the structure will only spawn on a moon or planet with no rings. **(Usage: 'requiresNoRings')**
-* **developmentStage**: This tag being present means that the structure is of a certain technology level. 0 meaning no civilisation, 1 is tribal/medieval, 2 would be pre-industrial, 3 would be Tauri, 4 Would be goauld level, 5 Tollanan, 6 Asgard, 7 Ancients.
+* **developmentStage**: This tag being present means that the structure is of a certain technology level. 0 meaning no civilisation, 1 is tribal/medieval, 2 would be pre-industrial, 3 would be Tauri, 4 Would be goauld level, 5 Tollanan, 6 Asgard, 7 Ancients. Excluding this tag means it will spawn regardless of the development level of a world.
 
 # Action blocks
 
