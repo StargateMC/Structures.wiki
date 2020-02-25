@@ -3,7 +3,7 @@
 # Spawning Criteria
 
 * **biomes**: A comma seperated list of biome wildcards. Usage: ('biomes:forest,desert,mountains') will allow this structure to spawn in biomes that contain one or more of those 3 words. If excluded, the structure can spawn in all biomes.
-* **races**: A comma seperated list of races. **Usage: ('races:WRAITH,HUMANS,JAFFA')** will allow this structure to spawn on npcs for, and on world controlled by a faction of this race. If excluded, the structure can spawn in all races.
+* **races**: A comma seperated list of races. **Usage: ('races:WRAITH,HUMANS,JAFFA')** will allow this structure to spawn on npcs for, and on world controlled by a faction of this race. If excluded, the structure can spawn for all races.
 * **requiresFaction**: This tag being on a data block anywhere within the structure will generate only if a faction is present on the world **(Usage: 'requiresFaction')**
 * **requiresNoFaction**: This tag being on a data block anywhere within the structure will generate only if no faction is present on the world **(Usage: 'requiresNoFaction')**
 * **requiresHabitableZone**: This tag being present means the structure will only spawn on a planet that is in a similar position to that of earth, compared to its star. **(Usage: 'requiresHabitableZone')**
