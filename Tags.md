@@ -16,6 +16,15 @@
 * **requiresRings**: This tag being present means the structure will only spawn on a moon or planet with rings. **(Usage: 'requiresRings')**
 * **requiresNoRings**: This tag being present means the structure will only spawn on a moon or planet with no rings. **(Usage: 'requiresNoRings')**
 * **developmentStage**: This tag being present means that the structure is of a certain technology level. 0 meaning no civilisation, 1 is tribal/medieval, 2 would be pre-industrial, 3 would be Tauri, 4 Would be goauld level, 5 Tollanan, 6 Asgard, 7 Ancients. Excluding this tag means it will spawn regardless of the development level of a world.
+* **spawnPositions**: This tag is a comma seperated list of spawn positions. It includes: INAIR, ONSOLIDSURFACE, ONLIQUIDSURFACE, BELOWLIQUIDSURFACE, ONLIQUIDBOTTOM, NEARSURFACEUNDERGROUND, DEEPUNDERGROUND. Not specifying this means that your structure will only spawn on a solid surface.
+* **surfaceVariance**: This tag is simply the amount of surface Y level variance within the structure bounds that this structure will tolerate. It defaults to 1.
+* **offset**: This tag is simply the amount on the Y axis that you want the structure offset when it spawns on a liquid or solid surface. The default is -1.
+* **isProtected**: This tag is simply the specify if the structure can be protected or not.
+* **radius**: This tag is the radius for the location/structure in all 3 directions (X,Y,Z). It defaults to 64. It is also the protection radius.
+* **damagedByUndergrund**: This tag is to specify if the structure is damaged by being underground. Note damaged structures will not be protected, nor will they spawn npcs.
+* **damagedByWater**: This tag is to specify if the structure is damaged by being under/on water. Note damaged structures will not be protected, nor will they spawn npcs.
+* **damagedByNoAtmo**: This tag is to specify if the structure is damaged by being in an environment with no atmosphere. Note damaged structures will not be protected, nor will they spawn npcs.
+* **damagedByAtmo**: This tag is to specify if the structure is damaged by being in an environment with an atmosphere. Note damaged structures will not be protected, nor will they spawn npcs.
 
 # Action blocks
 
