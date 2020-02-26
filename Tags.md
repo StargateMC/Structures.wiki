@@ -21,7 +21,7 @@
 * **offset**: This tag is simply the amount on the Y axis that you want the structure offset when it spawns on a liquid or solid surface. The default is -1.
 * **isProtected**: This tag is simply the specify if the structure can be protected or not.
 * **radius**: This tag is the radius for the location/structure in all 3 directions (X,Y,Z). It defaults to 64. It is also the protection radius.
-* **damagedByUndergrund**: This tag is to specify if the structure is damaged by being underground. Note damaged structures will not be protected, nor will they spawn npcs.
+* **damagedByUnderground**: This tag is to specify if the structure is damaged by being underground. Note damaged structures will not be protected, nor will they spawn npcs.
 * **damagedByWater**: This tag is to specify if the structure is damaged by being under/on water. Note damaged structures will not be protected, nor will they spawn npcs.
 * **damagedByNoAtmo**: This tag is to specify if the structure is damaged by being in an environment with no atmosphere. Note damaged structures will not be protected, nor will they spawn npcs.
 * **damagedByAtmo**: This tag is to specify if the structure is damaged by being in an environment with an atmosphere. Note damaged structures will not be protected, nor will they spawn npcs.
