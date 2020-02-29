@@ -33,7 +33,7 @@
 * **createsFaction** : This tag being on a data block anywhere within the structure will generate a faction for the world if it doesnt have one. **(Usage: 'createsFaction')**
 * **npcSpawns**:  A comma seperated list of npc categories. **Usage: ('npcSpawns: warrior,trader,healer')** This will allow this structure to spawn an npc of that type, based on the races and faction information available. Multiple blocks of this tag can exist, each being treated as an individual NPC spawn point.
 * **chance**:  A chance block is a block that signifies the block below it should not always spawn. **Usage: ('chance: 25')** This will allow the block to only spawn a % chance of the time.
-
+* **respawn**: A respawn block signifies that players can spawn back at this area if they die. This depends on them being friendly with the structure owners, if it has a faction.... as well as the area having atmosphere.
 # Special Block Handling
 
 * **zpm** : This tag being present signifies the blow below it is a zpm console, hub or interface cart. It handles spawning logic (such as if the block should spawn at all) as well as what kind of ZPM should be inside it, if any.
